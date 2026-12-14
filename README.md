@@ -1,6 +1,6 @@
 # From the heat equation to Black-Scholes
 
-![tests](https://github.com/YOUR-GITHUB-USERNAME/heat-to-black-scholes/actions/workflows/ci.yml/badge.svg)
+![tests](https://github.com/mattyy432/heat-to-black-scholes/actions/workflows/ci.yml/badge.svg)
 
 A physics-to-quant project: random walks become the heat equation, and the heat equation prices options.
 Built in Python, with a C++ Monte Carlo engine later on.
